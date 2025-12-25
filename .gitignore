@@ -1,0 +1,46 @@
+# General
+HELP.md
+
+# Maven / Spring Boot
+target/
+.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+# Build folders
+build/
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+# IDEs
+### STS ###
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+
+### IntelliJ IDEA ###
+.idea
+*.iws
+*.iml
+*.ipr
+
+### NetBeans ###
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+
+### VS Code ###
+.vscode/
+
+# Node / React
+frontend/node_modules/
+frontend/.pnp.*
+frontend/.yarn/*
+yarn-error.log
+src/main/java/com/drop/awsimageupload/config/AmazonConfig.java
